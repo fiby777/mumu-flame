@@ -179,7 +179,7 @@
   /* Floating bottom dock */
   #dock {
     position: fixed;
-    bottom: calc(64px + env(safe-area-inset-bottom, 0px));
+    bottom: calc(16px + env(safe-area-inset-bottom, 0px));
     left: 50%;
     transform: translateX(-50%);
     z-index: 20;
@@ -268,7 +268,7 @@
   #gift-toast {
     position: fixed;
     left: 50%;
-    bottom: calc(130px + env(safe-area-inset-bottom, 0px));
+    bottom: calc(82px + env(safe-area-inset-bottom, 0px));
     transform: translateX(-50%) translateY(14px) scale(0.95);
     z-index: 35;
     max-width: min(88vw, 340px);
@@ -419,7 +419,7 @@
     .sub-title { font-size: 11px; }
     #hint { display: none; }
     .glass-pill { padding: 7px 11px; font-size: 11.5px; }
-    #dock { padding: 5px 6px; gap: 3px; bottom: calc(68px + env(safe-area-inset-bottom, 0px)); max-width: calc(100vw - 20px); }
+    #dock { padding: 5px 6px; gap: 3px; }
     .dock-btn { padding: 7px 9px; font-size: 11.5px; gap: 4px; }
     .theme-dots { gap: 5px; padding: 0 4px 0 6px; }
     .theme-dot { width: 16px; height: 16px; }
